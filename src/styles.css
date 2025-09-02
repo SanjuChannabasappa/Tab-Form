@@ -1,0 +1,41 @@
+.tabs-container {
+  display: flex;
+}
+
+.tabs {
+  box-sizing: border-box;
+  padding: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+}
+
+.main-container {
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid gray;
+  height: 100dvh;
+}
+
+.content {
+  box-sizing: border-box;
+  border: 1px solid black;
+  height: 100%
+  margin-top: 5px;
+  padding: 10px;
+}
+
+.profile-details {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.highlight {
+  background-color: rgb(218, 213, 213);
+}
+
+.invisible {
+  opacity: 0;
+}
